@@ -1,0 +1,1 @@
+ALTER TABLE public.question_statuses ADD COLUMN original_answer text;

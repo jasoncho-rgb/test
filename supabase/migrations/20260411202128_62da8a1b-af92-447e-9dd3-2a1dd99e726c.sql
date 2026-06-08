@@ -1,0 +1,1 @@
+ALTER TABLE public.classes ADD COLUMN color text DEFAULT '#4f46e5';

@@ -1,0 +1,1 @@
+ALTER TABLE public.homework_assignments ALTER COLUMN due_date TYPE timestamptz USING due_date::timestamptz;
